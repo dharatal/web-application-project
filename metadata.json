@@ -1,0 +1,6 @@
+{
+  "name": "Hostel Mess Menu Reviewer",
+  "description": "Help hostel students check their daily mess menu, rate meals, submit reviews, explore dining analytics, and get AI-powered mess improvement insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
